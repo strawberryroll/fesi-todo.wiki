@@ -1,4 +1,4 @@
-# [Home](https://github.com/strawberryroll/fesi-todo.wiki.git)
+# [Home](https://github.com/strawberryroll/fesi-todo.wiki)
 ## Dev Diary
 ## Develop
 ## Design
