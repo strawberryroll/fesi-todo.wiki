@@ -1,0 +1,1 @@
+© 2026 {작성자}. All rights reserved.
