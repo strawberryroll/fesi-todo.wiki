@@ -1,3 +1,5 @@
+## [Home](https://github.com/strawberryroll/fesi-todo/wiki)
+
 ## Dev Diary
 * [[2026-03-13]]
 
